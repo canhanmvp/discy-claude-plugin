@@ -28,7 +28,10 @@ From the Claude plugin directory, or in Claude Code:
 
 ## Requirements
 
-- A Discy account (sign up at [app.discyhabit.com](https://app.discyhabit.com)). MCP access follows your Discy plan.
+- A Discy account (sign up at [app.discyhabit.com](https://app.discyhabit.com)) on a plan that includes AI app
+  access. Accounts without it can't use the Discy tools.
+- Reads count against a read allowance set by your Discy plan. When it is used up, the tool returns an
+  error that says so until the allowance resets.
 - Sign-in through OAuth the first time Claude uses a Discy tool. In Claude Code, run `/mcp` and choose
   **Authenticate** for `discy`.
 
